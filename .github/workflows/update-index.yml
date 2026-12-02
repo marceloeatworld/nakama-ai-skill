@@ -1,0 +1,49 @@
+name: Update Nakama Page Index
+
+on:
+  schedule:
+    # Run daily at 06:00 UTC
+    - cron: '0 6 * * *'
+  workflow_dispatch: # Allow manual trigger
+
+permissions:
+  contents: write
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Generate page index from heroiclabs.com/docs/llms.txt
+        run: bash scripts/generate-index.sh
+
+      - name: Check for changes
+        id: changes
+        run: |
+          if [ -z "$(git status --porcelain references/)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Read index version
+        if: steps.changes.outputs.changed == 'true'
+        id: version
+        run: |
+          source references/.index-version
+          echo "nakama=$nakama" >> "$GITHUB_OUTPUT"
+          echo "pages=$pages" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add references/
+          git commit -m "docs: update Nakama page index (${{ steps.version.outputs.pages }} pages, Nakama ${{ steps.version.outputs.nakama }})"
+          git push
