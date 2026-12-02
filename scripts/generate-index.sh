@@ -43,7 +43,7 @@ echo "    Nakama $NAKAMA_RELEASE"
 awk '/^## Nakama$/{f=1;next} /^## /{f=0} f' "$WORK_DIR/llms.txt" \
     | sed -nE 's#^- \[(.+) \(Nakama / [^)]+\)\]\(https://heroiclabs\.com/docs/nakama/(.*)llm\.md\).*#\2\t\1#p' \
     | sed -E 's#/\t#\t#' \
-    | sort -u > "$WORK_DIR/pages.tsv"
+    | LC_ALL=C sort -u > "$WORK_DIR/pages.tsv"
 
 COUNT=$(wc -l < "$WORK_DIR/pages.tsv")
 if [[ $COUNT -lt $MIN_PAGES ]]; then
