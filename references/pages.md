@@ -7,6 +7,7 @@ Every official Nakama docs page, grouped by section. Each link is the page's Mar
 
 ## Getting Started
 
+- [Getting Started](https://heroiclabs.com/docs/nakama/getting-started/llm.md) `getting-started`
 - [Architecture Overview](https://heroiclabs.com/docs/nakama/getting-started/architecture/llm.md) `getting-started/architecture`
 - [Benchmarks](https://heroiclabs.com/docs/nakama/getting-started/benchmarks/llm.md) `getting-started/benchmarks`
 - [CLI Commands](https://heroiclabs.com/docs/nakama/getting-started/commands/llm.md) `getting-started/commands`
@@ -14,9 +15,8 @@ Every official Nakama docs page, grouped by section. Each link is the page's Mar
 - [Docker Configuration](https://heroiclabs.com/docs/nakama/getting-started/configuration/docker-configuration/llm.md) `getting-started/configuration/docker-configuration`
 - [Nakama Console](https://heroiclabs.com/docs/nakama/getting-started/console/llm.md) `getting-started/console`
 - [Data Privacy](https://heroiclabs.com/docs/nakama/getting-started/data-privacy/llm.md) `getting-started/data-privacy`
-- [Getting Started](https://heroiclabs.com/docs/nakama/getting-started/llm.md) `getting-started`
-- [Docker Compose](https://heroiclabs.com/docs/nakama/getting-started/install/docker/llm.md) `getting-started/install/docker`
 - [Installation](https://heroiclabs.com/docs/nakama/getting-started/install/llm.md) `getting-started/install`
+- [Docker Compose](https://heroiclabs.com/docs/nakama/getting-started/install/docker/llm.md) `getting-started/install/docker`
 - [Linux](https://heroiclabs.com/docs/nakama/getting-started/install/linux/llm.md) `getting-started/install/linux`
 - [macOS Binary](https://heroiclabs.com/docs/nakama/getting-started/install/macos/llm.md) `getting-started/install/macos`
 - [Windows](https://heroiclabs.com/docs/nakama/getting-started/install/windows/llm.md) `getting-started/install/windows`
@@ -26,69 +26,69 @@ Every official Nakama docs page, grouped by section. Each link is the page's Mar
 
 ## Concepts
 
+- [Nakama Concepts](https://heroiclabs.com/docs/nakama/concepts/llm.md) `concepts`
 - [Authentication](https://heroiclabs.com/docs/nakama/concepts/authentication/llm.md) `concepts/authentication`
 - [Authentication Providers](https://heroiclabs.com/docs/nakama/concepts/authentication/authentication-providers/llm.md) `concepts/authentication/authentication-providers`
 - [Real-time Chat](https://heroiclabs.com/docs/nakama/concepts/chat/llm.md) `concepts/chat`
 - [Events](https://heroiclabs.com/docs/nakama/concepts/events/llm.md) `concepts/events`
-- [Best Practices](https://heroiclabs.com/docs/nakama/concepts/friends/best-practices/llm.md) `concepts/friends/best-practices`
 - [Friends](https://heroiclabs.com/docs/nakama/concepts/friends/llm.md) `concepts/friends`
-- [Groups Best Practices](https://heroiclabs.com/docs/nakama/concepts/groups/best-practices/llm.md) `concepts/groups/best-practices`
+- [Best Practices](https://heroiclabs.com/docs/nakama/concepts/friends/best-practices/llm.md) `concepts/friends/best-practices`
 - [Groups](https://heroiclabs.com/docs/nakama/concepts/groups/llm.md) `concepts/groups`
+- [Groups Best Practices](https://heroiclabs.com/docs/nakama/concepts/groups/best-practices/llm.md) `concepts/groups/best-practices`
+- [In-app Purchase Validation](https://heroiclabs.com/docs/nakama/concepts/iap-validation/llm.md) `concepts/iap-validation`
 - [Validate Apple App Store purchases](https://heroiclabs.com/docs/nakama/concepts/iap-validation/apple/llm.md) `concepts/iap-validation/apple`
 - [IAP providers](https://heroiclabs.com/docs/nakama/concepts/iap-validation/custom-provider/llm.md) `concepts/iap-validation/custom-provider`
 - [Validate Google Play purchases](https://heroiclabs.com/docs/nakama/concepts/iap-validation/google/llm.md) `concepts/iap-validation/google`
-- [In-app Purchase Validation](https://heroiclabs.com/docs/nakama/concepts/iap-validation/llm.md) `concepts/iap-validation`
-- [Leaderboards Best Practices](https://heroiclabs.com/docs/nakama/concepts/leaderboards/best-practices/llm.md) `concepts/leaderboards/best-practices`
 - [Leaderboards](https://heroiclabs.com/docs/nakama/concepts/leaderboards/llm.md) `concepts/leaderboards`
+- [Leaderboards Best Practices](https://heroiclabs.com/docs/nakama/concepts/leaderboards/best-practices/llm.md) `concepts/leaderboards/best-practices`
+- [Multiplayer Engine](https://heroiclabs.com/docs/nakama/concepts/multiplayer/llm.md) `concepts/multiplayer`
 - [Authoritative Multiplayer](https://heroiclabs.com/docs/nakama/concepts/multiplayer/authoritative/llm.md) `concepts/multiplayer/authoritative`
 - [Understand Match Listing](https://heroiclabs.com/docs/nakama/concepts/multiplayer/match-listing/llm.md) `concepts/multiplayer/match-listing`
 - [Matchmaker](https://heroiclabs.com/docs/nakama/concepts/multiplayer/matchmaker/llm.md) `concepts/multiplayer/matchmaker`
 - [Offline Matchmaking](https://heroiclabs.com/docs/nakama/concepts/multiplayer/matchmaker/offline-matchmaking/llm.md) `concepts/multiplayer/matchmaker/offline-matchmaking`
-- [Multiplayer Engine](https://heroiclabs.com/docs/nakama/concepts/multiplayer/llm.md) `concepts/multiplayer`
 - [Query Syntax](https://heroiclabs.com/docs/nakama/concepts/multiplayer/query-syntax/llm.md) `concepts/multiplayer/query-syntax`
 - [Client Relayed Multiplayer](https://heroiclabs.com/docs/nakama/concepts/multiplayer/relayed/llm.md) `concepts/multiplayer/relayed`
 - [Session-Based Multiplayer](https://heroiclabs.com/docs/nakama/concepts/multiplayer/session-based/llm.md) `concepts/multiplayer/session-based`
-- [Nakama Concepts](https://heroiclabs.com/docs/nakama/concepts/llm.md) `concepts`
 - [Notifications](https://heroiclabs.com/docs/nakama/concepts/notifications/llm.md) `concepts/notifications`
 - [Parties](https://heroiclabs.com/docs/nakama/concepts/parties/llm.md) `concepts/parties`
-- [Session Management](https://heroiclabs.com/docs/nakama/concepts/session/management/llm.md) `concepts/session/management`
 - [Sessions](https://heroiclabs.com/docs/nakama/concepts/session/llm.md) `concepts/session`
+- [Session Management](https://heroiclabs.com/docs/nakama/concepts/session/management/llm.md) `concepts/session/management`
 - [Sockets](https://heroiclabs.com/docs/nakama/concepts/sockets/llm.md) `concepts/sockets`
 - [Status](https://heroiclabs.com/docs/nakama/concepts/status/llm.md) `concepts/status`
+- [Storage Engine](https://heroiclabs.com/docs/nakama/concepts/storage/llm.md) `concepts/storage`
 - [Collections](https://heroiclabs.com/docs/nakama/concepts/storage/collections/llm.md) `concepts/storage/collections`
 - [Modeling for Scalability](https://heroiclabs.com/docs/nakama/concepts/storage/modeling/llm.md) `concepts/storage/modeling`
 - [Access Controls](https://heroiclabs.com/docs/nakama/concepts/storage/permissions/llm.md) `concepts/storage/permissions`
 - [Storage Search](https://heroiclabs.com/docs/nakama/concepts/storage/search/llm.md) `concepts/storage/search`
-- [Storage Engine](https://heroiclabs.com/docs/nakama/concepts/storage/llm.md) `concepts/storage`
 - [Tournaments](https://heroiclabs.com/docs/nakama/concepts/tournaments/llm.md) `concepts/tournaments`
 - [User accounts](https://heroiclabs.com/docs/nakama/concepts/user-accounts/llm.md) `concepts/user-accounts`
 
 ## Server Framework (Go, TypeScript, Lua runtimes)
 
 - [Error reference](https://heroiclabs.com/docs/nakama/server-framework/errors/llm.md) `server-framework/errors`
+- [Go Runtime](https://heroiclabs.com/docs/nakama/server-framework/go-runtime/llm.md) `server-framework/go-runtime`
 - [Code Samples](https://heroiclabs.com/docs/nakama/server-framework/go-runtime/code-samples/llm.md) `server-framework/go-runtime/code-samples`
 - [Function Reference](https://heroiclabs.com/docs/nakama/server-framework/go-runtime/function-reference/llm.md) `server-framework/go-runtime/function-reference`
 - [Match Handler API](https://heroiclabs.com/docs/nakama/server-framework/go-runtime/function-reference/match-handler/llm.md) `server-framework/go-runtime/function-reference/match-handler`
 - [Match Runtime API](https://heroiclabs.com/docs/nakama/server-framework/go-runtime/function-reference/match-runtime/llm.md) `server-framework/go-runtime/function-reference/match-runtime`
 - [Dependency Pinning](https://heroiclabs.com/docs/nakama/server-framework/go-runtime/go-dependencies/llm.md) `server-framework/go-runtime/go-dependencies`
-- [Go Runtime](https://heroiclabs.com/docs/nakama/server-framework/go-runtime/llm.md) `server-framework/go-runtime`
+- [Introduction](https://heroiclabs.com/docs/nakama/server-framework/introduction/llm.md) `server-framework/introduction`
 - [Best Practices](https://heroiclabs.com/docs/nakama/server-framework/introduction/best-practices/llm.md) `server-framework/introduction/best-practices`
 - [Hooks](https://heroiclabs.com/docs/nakama/server-framework/introduction/hooks/llm.md) `server-framework/introduction/hooks`
-- [Introduction](https://heroiclabs.com/docs/nakama/server-framework/introduction/llm.md) `server-framework/introduction`
 - [Runtime Context](https://heroiclabs.com/docs/nakama/server-framework/introduction/runtime-context/llm.md) `server-framework/introduction/runtime-context`
+- [Lua Runtime](https://heroiclabs.com/docs/nakama/server-framework/lua-runtime/llm.md) `server-framework/lua-runtime`
 - [Code Samples](https://heroiclabs.com/docs/nakama/server-framework/lua-runtime/code-samples/llm.md) `server-framework/lua-runtime/code-samples`
 - [Function Reference](https://heroiclabs.com/docs/nakama/server-framework/lua-runtime/function-reference/llm.md) `server-framework/lua-runtime/function-reference`
 - [Match Handler API](https://heroiclabs.com/docs/nakama/server-framework/lua-runtime/function-reference/match-handler/llm.md) `server-framework/lua-runtime/function-reference/match-handler`
 - [Match Runtime API](https://heroiclabs.com/docs/nakama/server-framework/lua-runtime/function-reference/match-runtime/llm.md) `server-framework/lua-runtime/function-reference/match-runtime`
-- [Lua Runtime](https://heroiclabs.com/docs/nakama/server-framework/lua-runtime/llm.md) `server-framework/lua-runtime`
 - [Server Runtime Examples](https://heroiclabs.com/docs/nakama/server-framework/runtime-examples/llm.md) `server-framework/runtime-examples`
 - [Server To Server](https://heroiclabs.com/docs/nakama/server-framework/runtime-examples/server-to-server/llm.md) `server-framework/runtime-examples/server-to-server`
 - [Streams](https://heroiclabs.com/docs/nakama/server-framework/streams/llm.md) `server-framework/streams`
+- [TypeScript Runtime](https://heroiclabs.com/docs/nakama/server-framework/typescript-runtime/llm.md) `server-framework/typescript-runtime`
 - [Code Samples](https://heroiclabs.com/docs/nakama/server-framework/typescript-runtime/code-samples/llm.md) `server-framework/typescript-runtime/code-samples`
 - [Function Reference](https://heroiclabs.com/docs/nakama/server-framework/typescript-runtime/function-reference/llm.md) `server-framework/typescript-runtime/function-reference`
 - [Match Handler API](https://heroiclabs.com/docs/nakama/server-framework/typescript-runtime/function-reference/match-handler/llm.md) `server-framework/typescript-runtime/function-reference/match-handler`
 - [Match Runtime API](https://heroiclabs.com/docs/nakama/server-framework/typescript-runtime/function-reference/match-runtime/llm.md) `server-framework/typescript-runtime/function-reference/match-runtime`
-- [TypeScript Runtime](https://heroiclabs.com/docs/nakama/server-framework/typescript-runtime/llm.md) `server-framework/typescript-runtime`
 
 ## Client Libraries
 
@@ -99,8 +99,8 @@ Every official Nakama docs page, grouped by section. Each link is the page's Mar
 - [C++](https://heroiclabs.com/docs/nakama/client-libraries/cpp/llm.md) `client-libraries/cpp`
 - [Dart (Flutter)](https://heroiclabs.com/docs/nakama/client-libraries/dart/llm.md) `client-libraries/dart`
 - [Defold](https://heroiclabs.com/docs/nakama/client-libraries/defold/llm.md) `client-libraries/defold`
-- [Godot 3](https://heroiclabs.com/docs/nakama/client-libraries/godot-3/llm.md) `client-libraries/godot-3`
 - [Godot 4](https://heroiclabs.com/docs/nakama/client-libraries/godot/llm.md) `client-libraries/godot`
+- [Godot 3](https://heroiclabs.com/docs/nakama/client-libraries/godot-3/llm.md) `client-libraries/godot-3`
 - [Java/Android](https://heroiclabs.com/docs/nakama/client-libraries/java/llm.md) `client-libraries/java`
 - [JavaScript](https://heroiclabs.com/docs/nakama/client-libraries/javascript/llm.md) `client-libraries/javascript`
 - [Authoritative In-game Items](https://heroiclabs.com/docs/nakama/client-libraries/snippets/authoritative-read/llm.md) `client-libraries/snippets/authoritative-read`
@@ -111,11 +111,12 @@ Every official Nakama docs page, grouped by section. Each link is the page's Mar
 - [Updating User Metadata](https://heroiclabs.com/docs/nakama/client-libraries/snippets/user-metadata/llm.md) `client-libraries/snippets/user-metadata`
 - [Swift](https://heroiclabs.com/docs/nakama/client-libraries/swift/llm.md) `client-libraries/swift`
 - [Unity/.Net](https://heroiclabs.com/docs/nakama/client-libraries/unity/llm.md) `client-libraries/unity`
-- [v3 Migration Guide](https://heroiclabs.com/docs/nakama/client-libraries/unreal/migration-guide/llm.md) `client-libraries/unreal/migration-guide`
 - [Unreal](https://heroiclabs.com/docs/nakama/client-libraries/unreal/llm.md) `client-libraries/unreal`
+- [v3 Migration Guide](https://heroiclabs.com/docs/nakama/client-libraries/unreal/migration-guide/llm.md) `client-libraries/unreal/migration-guide`
 
 ## Guides
 
+- [Guides](https://heroiclabs.com/docs/nakama/guides/llm.md) `guides`
 - [How to build bucketed leaderboards](https://heroiclabs.com/docs/nakama/guides/concepts/bucketed-leaderboards/llm.md) `guides/concepts/bucketed-leaderboards`
 - [How to set up custom authentication with third-party services](https://heroiclabs.com/docs/nakama/guides/concepts/custom-authentication/llm.md) `guides/concepts/custom-authentication`
 - [How to build friend and group leaderboards](https://heroiclabs.com/docs/nakama/guides/concepts/custom-leaderboards/llm.md) `guides/concepts/custom-leaderboards`
@@ -138,7 +139,6 @@ Every official Nakama docs page, grouped by section. Each link is the page's Mar
 - [How to deliver game assets using Amazon S3 and Nakama](https://heroiclabs.com/docs/nakama/guides/deployment/asset-management/llm.md) `guides/deployment/asset-management`
 - [How to deploy Nakama on DigitalOcean](https://heroiclabs.com/docs/nakama/guides/deployment/digital-ocean/llm.md) `guides/deployment/digital-ocean`
 - [How to update game settings with remote configuration](https://heroiclabs.com/docs/nakama/guides/deployment/remote-configuration/llm.md) `guides/deployment/remote-configuration`
-- [Guides](https://heroiclabs.com/docs/nakama/guides/llm.md) `guides`
 - [How to run background jobs in Nakama](https://heroiclabs.com/docs/nakama/guides/server-framework/background-jobs/llm.md) `guides/server-framework/background-jobs`
 - [Debugging with Delve](https://heroiclabs.com/docs/nakama/guides/server-framework/debugging-with-delve/llm.md) `guides/server-framework/debugging-with-delve`
 - [How to restrict access to Nakama APIs](https://heroiclabs.com/docs/nakama/guides/server-framework/guarding-apis/llm.md) `guides/server-framework/guarding-apis`
@@ -149,11 +149,12 @@ Every official Nakama docs page, grouped by section. Each link is the page's Mar
 
 ## Tutorials
 
+- [Tutorials](https://heroiclabs.com/docs/nakama/tutorials/llm.md) `tutorials`
 - [Fish Game](https://heroiclabs.com/docs/nakama/tutorials/godot/fishgame/llm.md) `tutorials/godot/fishgame`
 - [Tic-Tac-Toe PhaserJS](https://heroiclabs.com/docs/nakama/tutorials/javascript/xoxo/llm.md) `tutorials/javascript/xoxo`
-- [Tutorials](https://heroiclabs.com/docs/nakama/tutorials/llm.md) `tutorials`
 - [Fish Game](https://heroiclabs.com/docs/nakama/tutorials/unity/fishgame/llm.md) `tutorials/unity/fishgame`
 - [Ninja Battle](https://heroiclabs.com/docs/nakama/tutorials/unity/ninja-battle/llm.md) `tutorials/unity/ninja-battle`
+- [Pirate Panic](https://heroiclabs.com/docs/nakama/tutorials/unity/pirate-panic/llm.md) `tutorials/unity/pirate-panic`
 - [Authentication](https://heroiclabs.com/docs/nakama/tutorials/unity/pirate-panic/authentication/llm.md) `tutorials/unity/pirate-panic/authentication`
 - [Clans](https://heroiclabs.com/docs/nakama/tutorials/unity/pirate-panic/clans/llm.md) `tutorials/unity/pirate-panic/clans`
 - [Friends](https://heroiclabs.com/docs/nakama/tutorials/unity/pirate-panic/friends/llm.md) `tutorials/unity/pirate-panic/friends`
@@ -161,7 +162,6 @@ Every official Nakama docs page, grouped by section. Each link is the page's Mar
 - [Matchmaking](https://heroiclabs.com/docs/nakama/tutorials/unity/pirate-panic/matchmaking/llm.md) `tutorials/unity/pirate-panic/matchmaking`
 - [Multiplayer](https://heroiclabs.com/docs/nakama/tutorials/unity/pirate-panic/multiplayer/llm.md) `tutorials/unity/pirate-panic/multiplayer`
 - [Notifications](https://heroiclabs.com/docs/nakama/tutorials/unity/pirate-panic/notifications/llm.md) `tutorials/unity/pirate-panic/notifications`
-- [Pirate Panic](https://heroiclabs.com/docs/nakama/tutorials/unity/pirate-panic/llm.md) `tutorials/unity/pirate-panic`
 - [Storage](https://heroiclabs.com/docs/nakama/tutorials/unity/pirate-panic/storage/llm.md) `tutorials/unity/pirate-panic/storage`
 
 ## API
