@@ -133,7 +133,7 @@ Copy `docker-compose.yml` from the Docker Compose page above, then run `docker c
 | 7351 | Nakama Console, default login `admin` / `password` |
 | 7349 | gRPC API |
 
-Before going live, change `socket.server_key` (default `defaultkey`), `session.encryption_key`, `session.refresh_encryption_key`, `runtime.http_key` and `console.password`.
+Before going live, change `socket.server_key` (default `defaultkey`), `session.encryption_key`, `session.refresh_encryption_key`, `runtime.http_key`, `console.password` and `console.signing_key`.
 
 ### Godot 4 client
 
@@ -192,6 +192,6 @@ let InitModule: nkruntime.InitModule = function (ctx: nkruntime.Context, logger:
 ```
 
 - All 7 match handler functions are required. Their signatures are on the TypeScript match handler API page.
-- `matchInit` returns `{ state, tickRate, label }`. `matchLoop` runs `tickRate` times per second and must finish before the next tick, or the server ends the match.
-- A match ends only when a handler returns a null state.
+- `matchInit` returns `{ state, tickRate, label }`. `matchLoop` runs `tickRate` times per second and must finish before the next tick. If ticks fall behind, the server tries to catch up; if too many fall behind, it ends the match.
+- A handler that returns a null state ends the match. The server also ends it on graceful shutdown (after `matchTerminate`) and, when `match.max_empty_sec` is set, once the match has been empty that long.
 - Build with `npx tsc` and point the server at the output: `runtime.js_entrypoint: "build/index.js"`.
