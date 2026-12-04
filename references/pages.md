@@ -131,6 +131,7 @@ Every official Nakama docs page, grouped by section. Each link is the page's Mar
 - [How to create a multiplayer lobby system](https://heroiclabs.com/docs/nakama/guides/concepts/lobby/llm.md) `guides/concepts/lobby`
 - [How to exclude blocked users from matchmaking](https://heroiclabs.com/docs/nakama/guides/concepts/matchmaking-blocked-users/llm.md) `guides/concepts/matchmaking-blocked-users`
 - [How to add passive (asynchronous) multiplayer](https://heroiclabs.com/docs/nakama/guides/concepts/passive-multiplayer/llm.md) `guides/concepts/passive-multiplayer`
+- [Add Nakama to a Photon Fusion game](https://heroiclabs.com/docs/nakama/guides/concepts/photon-integration/llm.md) `guides/concepts/photon-integration`
 - [How to integrate Nakama with PurrNet's PurrLobby](https://heroiclabs.com/docs/nakama/guides/concepts/purrnet-integration/llm.md) `guides/concepts/purrnet-integration`
 - [How to build skill-based matchmaking (SBMM) in Nakama](https://heroiclabs.com/docs/nakama/guides/concepts/skill-based-matchmaking/llm.md) `guides/concepts/skill-based-matchmaking`
 - [How to implement silent social sign-in](https://heroiclabs.com/docs/nakama/guides/concepts/social-sign-in/llm.md) `guides/concepts/social-sign-in`
