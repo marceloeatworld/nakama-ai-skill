@@ -8,6 +8,7 @@ Every official Nakama docs page, grouped by section. Each link is the page's Mar
 ## Getting Started
 
 - [Getting Started](https://heroiclabs.com/docs/nakama/getting-started/llm.md) `getting-started`
+- [About Docker Containers](https://heroiclabs.com/docs/nakama/getting-started/about-docker-containers/llm.md) `getting-started/about-docker-containers`
 - [Architecture Overview](https://heroiclabs.com/docs/nakama/getting-started/architecture/llm.md) `getting-started/architecture`
 - [Benchmarks](https://heroiclabs.com/docs/nakama/getting-started/benchmarks/llm.md) `getting-started/benchmarks`
 - [CLI Commands](https://heroiclabs.com/docs/nakama/getting-started/commands/llm.md) `getting-started/commands`
